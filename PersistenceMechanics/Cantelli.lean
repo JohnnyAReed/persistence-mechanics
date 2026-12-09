@@ -61,7 +61,7 @@ theorem cantelli_tail_bound
       have hY_ge : a ≤ Y ω := by
         have : X ω - m ≤ -a := hω
         dsimp [Y]; linarith
-      have h_le : a + u ≤ Y ω + u := add_le_add_right hY_ge u
+      have h_le : a + u ≤ Y ω + u := by linarith
       exact pow_le_pow_left₀ (le_of_lt hau_pos) h_le 2
     · rw [Set.indicator_of_notMem hω]
       exact sq_nonneg (Y ω + u)
@@ -119,7 +119,7 @@ theorem cantelli_nonpos_le
     μ.real {ω | X ω ≤ 0} ≤ v / (v + m ^ 2) := by
   intro m v
   have h_set : {ω | X ω ≤ 0} = {ω | X ω - m ≤ -m} := by
-    ext ω; simp only [Set.mem_setOf_eq]; constructor <;> intro h <;> linarith
+    ext ω; simp only [Set.mem_ofPred_eq]; constructor <;> intro h <;> linarith
   rw [h_set]
   exact cantelli_tail_bound hX hInt1 hInt2 hm_pos
 
