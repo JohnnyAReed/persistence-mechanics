@@ -1,6 +1,9 @@
 import PersistenceMechanics.RealBarrier
 import PersistenceMechanics.Cantelli
 import PersistenceMechanics.FitzHughNagumo
+import PersistenceMechanics.StochasticSDE
+import PersistenceMechanics.IndepBrownianPairIto
+import PersistenceMechanics.PathEntropyTUR
 
 /-!
 # Persistence Mechanics: Formal Foundations in Lean 4

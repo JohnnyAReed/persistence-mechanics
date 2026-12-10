@@ -9,10 +9,15 @@ Built on `Mathlib` and [`formal-mathfin`](https://github.com/formal-applied-math
 ## Repository Structure
 
 ### 1. Lean 4 Formalization (`PersistenceMechanics/`)
+All **19** core theorems are sorry-free and pass a build-time `#print axioms` audit (`PersistenceMechanics/AxiomAudit.lean`) verifying dependence strictly on `[propext, Classical.choice, Quot.sound]`:
+
 * `PersistenceMechanics/RealBarrier.lean` — 1D time-dependent `C^{1,3}` Itô barrier lower bound (`ito_barrier_ae_lower_bound`) and drifted Brownian barrier expectation monotonicity (`drifted_brownian_barrier_expectation_mono`).
 * `PersistenceMechanics/Cantelli.lean` — Mathlib-grounded proof of the one-sided Cantelli inequality (`cantelli_tail_bound`, `cantelli_nonpos_le`).
-* `PersistenceMechanics/FitzHughNagumo.lean` — Genuine `HasDerivAt`-verified partial derivatives of the 2D FitzHugh–Nagumo drift field, phase-space divergence, and antisymmetric vorticity (`fhn_vorticity_at_three : fhn_vorticity 3 = -5 / 3`).
-* `PersistenceMechanics/AxiomAudit.lean` — Build-time `#print axioms` gate verifying zero `sorryAx` and zero custom axioms.
+* `PersistenceMechanics/FitzHughNagumo.lean` — Genuine `HasDerivAt`-verified partial derivatives of the 2D FitzHugh–Nagumo drift field (`fhn_dv_hasDerivAt_v`, `fhn_dv_hasDerivAt_w`, `fhn_dw_hasDerivAt_v`, `fhn_dw_hasDerivAt_w`), phase-space divergence, and antisymmetric vorticity (`fhn_vorticity_strictly_negative`, `fhn_vorticity_at_three : fhn_vorticity 3 = -5 / 3`).
+* `PersistenceMechanics/StochasticSDE.lean` — Arbitrary-horizon Lipschitz SDE existence/uniqueness (`sde_unique_solution_any_horizon`), continuous exit-time localizing sequences (`kernel_exitTime_localizing`), and exponential barrier Itô bounds (`ito_process_exp_barrier_ae_lower_bound`).
+* `PersistenceMechanics/IndepBrownianPairIto.lean` — Pathwise 3D Itô reduction with vanishing cross-variation (`ito_formula_3d_zero_cross_of_tendsto`) and zero expected cross-increment for independent filtered pre-Brownian pairs (`indep_brownian_increment_cross_integral_eq_zero`).
+* `PersistenceMechanics/PathEntropyTUR.lean` — Bounded-adapted and bounded-predictable Girsanov Brownian motion theorems (`girsanov_bounded_adapted_brownian`, `girsanov_bounded_predictable_brownian`), path-space KL non-negativity (`path_kl_nonneg_of_unit_density`), and the TUR–Cantelli dissipation floor (`tur_cantelli_dissipation_floor`).
+* `PersistenceMechanics/AxiomAudit.lean` — Build-time `#print axioms` gate verifying zero `sorryAx` and zero custom axioms across all 19 core theorems.
 
 ### 2. Real-World Empirical & World-Model Pipeline (`pipeline/`)
 * `pipeline/real_network_lrg.py` — Computes Laplacian Renormalization Group (LRG) heat capacity `C(τ)`, structural transition scale `τ*`, spectral dimension `d_s`, and the Shapley-weighted **Inheritance Index** (`1 - D_pre,post`) on empirical graphs under 25% random vs. targeted shocks, benchmarked against Erdős–Rényi baselines.
@@ -59,4 +64,4 @@ python3 benchmarks/hit_scaling_test.py
 ---
 
 ## What Is Not Yet Formalized in Lean 4
-The broader continuous stochastic framework—including exit-time localization on compact viability kernels, 2D coupled stochastic FitzHugh–Nagumo SDEs via independent Brownian pairs, Fokker–Planck non-equilibrium steady states (`P_ss`), the Thermodynamic Uncertainty Relation (TUR), infinite-dimensional Helmholtz–Hodge decomposition, and dynamic variational boundaries—is **not** yet formalized in Lean 4.
+The remaining frontier targets—including full 2D coupled stochastic FitzHugh–Nagumo SDE solutions with optional-stopping non-exit, forward Fokker–Planck non-equilibrium steady states (`P_ss` with `∇ · J_ss = 0`), first-principles Stratonovich TUR derivations, finite-dimensional/graph Helmholtz–Hodge decompositions, Fisher-metric dynamic variational boundaries, and the infinite-dimensional open problems in `Frontier.lean` (Freidlin–Wentzell quasi-potentials, Hodge–Morrey decompositions, and Hadamard shape derivatives)—are **not** yet formalized in Lean 4.
