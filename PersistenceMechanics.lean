@@ -6,6 +6,7 @@ import PersistenceMechanics.IndepBrownianPairIto
 import PersistenceMechanics.PathEntropyTUR
 import PersistenceMechanics.Hodge
 import PersistenceMechanics.FisherBoundary
+import PersistenceMechanics.Examples
 
 /-!
 # Persistence Mechanics: Formal Foundations in Lean 4
@@ -28,4 +29,3 @@ Verified core library built on `Mathlib` and `formal-mathfin` (`v2.1.0`):
   Fisher-metric Riemannian gradient descent, and energetic contraction.
 -/
 
-import PersistenceMechanics.Examples

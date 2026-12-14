@@ -4,7 +4,7 @@ namespace PersistenceMechanics
 
 /-- Concrete non-vacuity witness for FHN Jacobian splitting and zero-work vorticity at c = 3, b = 1, v = 0. -/
 example (u : Fin 2 → ℝ) :
- u ⬝ᵥ ((skewPart (fhnJacobian 3 1 0)) *ᵥ u) = 0 :=
+ dotProduct u (Matrix.mulVec (skewPart (fhnJacobian 3 1 0)) u) = 0 :=
  skewPart_quadForm_zero (fhnJacobian 3 1 0) u
 
 example : skewPart (fhnJacobian 3 1 0) 0 1 = fhn_vorticity 3 :=
