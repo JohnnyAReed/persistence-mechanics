@@ -4,13 +4,17 @@ import PersistenceMechanics.FitzHughNagumo
 import PersistenceMechanics.StochasticSDE
 import PersistenceMechanics.IndepBrownianPairIto
 import PersistenceMechanics.PathEntropyTUR
+import PersistenceMechanics.Hodge
+import PersistenceMechanics.FisherBoundary
 
 /-!
 # Axiom Audit
+
 Verifies that all public theorems in `PersistenceMechanics` depend only on
 Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) and
 contain zero `sorryAx` or custom axioms.
 -/
+
 #print axioms PersistenceMechanics.ito_barrier_ae_lower_bound
 #print axioms PersistenceMechanics.drifted_brownian_barrier_expectation_mono
 #print axioms PersistenceMechanics.cantelli_tail_bound
@@ -30,3 +34,16 @@ contain zero `sorryAx` or custom axioms.
 #print axioms PersistenceMechanics.girsanov_bounded_predictable_brownian
 #print axioms PersistenceMechanics.path_kl_nonneg_of_unit_density
 #print axioms PersistenceMechanics.tur_cantelli_dissipation_floor
+#print axioms PersistenceMechanics.matrix_sym_skew_split
+#print axioms PersistenceMechanics.symPart_transpose
+#print axioms PersistenceMechanics.skewPart_transpose
+#print axioms PersistenceMechanics.skewPart_quadForm_zero
+#print axioms PersistenceMechanics.fhn_skewPart_eq_vorticity
+#print axioms PersistenceMechanics.ker_adjoint_eq_range_orthogonal
+#print axioms PersistenceMechanics.discrete_hodge_decomposition
+#print axioms PersistenceMechanics.zero_solenoidal_zero_circulation
+#print axioms PersistenceMechanics.coupledFunctional_hasFDerivAt
+#print axioms PersistenceMechanics.fisher_riemannian_descent_nonpos
+#print axioms PersistenceMechanics.fisher_riemannian_descent_strict
+#print axioms PersistenceMechanics.energetic_contraction_of_pos_descent
+#print axioms PersistenceMechanics.energetic_contraction_diagonal_fisher
