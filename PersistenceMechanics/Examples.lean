@@ -14,7 +14,7 @@ example : fhnJacobian 3 1 0 = symPart (fhnJacobian 3 1 0) + skewPart (fhnJacobia
  matrix_sym_skew_split (fhnJacobian 3 1 0)
 
 
-example : ∃ c : ℝ, fhn_vorticity c &lt; 0 :=
+example : ∃ c : ℝ, fhn_vorticity c < 0 :=
  ⟨3, fhn_vorticity_strictly_negative 3 (by norm_num)⟩
 
 example : ∃ J : Matrix (Fin 2) (Fin 2) ℝ, J = symPart J + skewPart J :=
