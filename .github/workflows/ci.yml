@@ -1,0 +1,28 @@
+name: Lean 4 CI and Axiom Audit
+
+on:
+ push:
+ branches: [ main, master ]
+ pull_request:
+
+jobs:
+ build:
+ runs-on: ubuntu-latest
+ steps:
+ - uses: actions/checkout@v4
+ - name: Install elan
+ run: |
+ curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+ echo "$HOME/.elan/bin" &gt;&gt; $GITHUB_PATH
+ - name: Fetch Mathlib cache
+ run: lake exe cache get
+ - name: Build PersistenceMechanics
+ run: lake build
+ - name: Run AxiomAudit
+ run: lake env lean PersistenceMechanics/AxiomAudit.lean
+ - name: Check no sorry in core library
+ run: |
+ if grep -rnE "\bsorry\b" PersistenceMechanics.lean PersistenceMechanics/; then
+ echo "Found sorry in PersistenceMechanics!"
+ exit 1
+ fi
