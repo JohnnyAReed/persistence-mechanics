@@ -54,3 +54,23 @@ This document maps every claim in Persistence Mechanics V5.0 to its Lean 4 statu
 ## 2. Quarantined Open Targets (`frontier` — explicit `sorry`, excluded from core)
 
 - `Frontier.lean`: General $d$-dimensional Fokker–Planck NESS existence, Stratonovich linear response, infinite-dimensional Hodge–Morrey decompositions, and nonsmooth Hadamard shape calculus.
+
+## Paper-to-Lean Correspondence
+
+| Paper Item | Lean Declaration | Module | Status |
+| :--- | :--- | :--- | :--- |
+| Theorem 2.1 (Itô Barrier Lower Bound) | `PersistenceMechanics.ito_barrier_ae_lower_bound` | `PersistenceMechanics/RealBarrier.lean` | `full` |
+| Proposition 2.2 (Drifted Brownian Monotonicity) | `PersistenceMechanics.drifted_brownian_barrier_expectation_mono` | `PersistenceMechanics/RealBarrier.lean` | `full` |
+| Theorem 2.3 (SDE Unique Solution) | `PersistenceMechanics.sde_unique_solution_any_horizon` | `PersistenceMechanics/StochasticSDE.lean` | `full` |
+| Proposition 2.4 (Cantelli Tail Bound) | `PersistenceMechanics.cantelli_tail_bound` | `PersistenceMechanics/Cantelli.lean` | `full` |
+| Theorem 2.5 (TUR–Cantelli Dissipation Floor) | `PersistenceMechanics.tur_cantelli_dissipation_floor` | `PersistenceMechanics/Thermodynamics.lean` | `full` |
+| Theorem 3.1 (Matrix Sym/Skew Splitting) | `PersistenceMechanics.matrix_sym_skew_split` | `PersistenceMechanics/Hodge.lean` | `full` |
+| Proposition 3.2 (Zero-Work Solenoidal Form) | `PersistenceMechanics.skewPart_quadForm_zero` | `PersistenceMechanics/Hodge.lean` | `full` |
+| Theorem 3.3 (Discrete Graph Hodge Decomposition) | `PersistenceMechanics.discrete_hodge_decomposition` | `PersistenceMechanics/Hodge.lean` | `full` |
+| Theorem 4.1 (Fisher-Metric Descent) | `PersistenceMechanics.fisher_riemannian_descent_nonpos` | `PersistenceMechanics/FisherBoundary.lean` | `full` |
+| Theorem 4.2 (Energetic Contraction Principle) | `PersistenceMechanics.energetic_contraction_diagonal_fisher` | `PersistenceMechanics/FisherBoundary.lean` | `full` |
+| Proposition 5.1 (2D FHN Vorticity at c = 3) | `PersistenceMechanics.fhn_vorticity_at_three` | `PersistenceMechanics/FitzHughNagumo.lean` | `full` |
+
+## Authoring and AI Assistance Disclosure
+
+This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-agent assistance. All core declarations are kernel-checked under `[propext, Classical.choice, Quot.sound]` via `PersistenceMechanics/AxiomAudit.lean` with zero `sorryAx`.

@@ -27,3 +27,5 @@ Verified core library built on `Mathlib` and `formal-mathfin` (`v2.1.0`):
 - `PersistenceMechanics.FisherBoundary`: Parametric level-set boundaries,
   Fisher-metric Riemannian gradient descent, and energetic contraction.
 -/
+
+import PersistenceMechanics.Examples

@@ -1,3 +1,8 @@
+# Open Frontier Targets (Unproved Analytical Milestones)
+
+Preserved from the former `Frontier.lean` so the Lean source tree remains 100% `sorry`-free.
+
+```lean
 import Mathlib.Analysis.Calculus.FDeriv.Basic
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.PiL2
@@ -97,3 +102,5 @@ theorem hadamard_shape_derivative_upkeep
   sorry
 
 end PersistenceMechanics.Frontier
+
+```
