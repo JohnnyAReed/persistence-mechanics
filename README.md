@@ -1,3 +1,5 @@
+[![cLEANsheet Verified: Gold]([suspicious link removed])](https://anrgusc.github.io/cLEANsheet/?repo=JohnnyAReed%2Fpersistence-mechanics&ref=41b061b97782b82582a8d59b7e8901a73be7b78f)
+
 # Persistence Mechanics
 
 Machine-checked stochastic foundations in **Lean 4** paired with rectified non-equilibrium theory, numerical falsification benchmarks, and real-world empirical / neural world-model pipelines.
@@ -85,3 +87,8 @@ The remaining frontier targetsâ€”including full 2D coupled stochastic FitzHughâ€
 ## Authoring and AI Assistance Disclosure
 
 This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-agent assistance. All core declarations are kernel-checked under `[propext, Classical.choice, Quot.sound]` via `PersistenceMechanics/AxiomAudit.lean` with zero `sorryAx`.
+
+## Companion Repositories
+
+- **ContinuousTUR:** `JohnnyAReed/ContinuousTUR` (26 audited Lean 4 theorems for continuous-time Stratonovich TUR and 1D Fokker-Planck NESS).
+- **Persistence Monitor (`v0.3.0`):** `JohnnyAReed/persistence-monitor` (subspace split-flow diagnostics, AR(1)-whitened conformal e-processes, and `LeWorldModel` `hf_pusht` Branch C negative control).
