@@ -74,3 +74,8 @@ This document maps every claim in Persistence Mechanics V5.0 to its Lean 4 statu
 ## Authoring and AI Assistance Disclosure
 
 This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-agent assistance. All core declarations are kernel-checked under `[propext, Classical.choice, Quot.sound]` via `PersistenceMechanics/AxiomAudit.lean` with zero `sorryAx`.
+
+## AI-Use & Provenance Disclosure
+
+- **AI Tools/Models Used:** AI assistants (Gemini, Claude, and GPT/Codex) were used for Lean 4 tactic drafting, proof refactoring, and documentation formatting.
+- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against Persistence Mechanics V5.0 (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).

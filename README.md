@@ -92,3 +92,8 @@ This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-ag
 
 - **ContinuousTUR:** `JohnnyAReed/ContinuousTUR` (26 audited Lean 4 theorems for continuous-time Stratonovich TUR and 1D Fokker-Planck NESS).
 - **Persistence Monitor (`v0.3.0`):** `JohnnyAReed/persistence-monitor` (subspace split-flow diagnostics, AR(1)-whitened conformal e-processes, and `LeWorldModel` `hf_pusht` Branch C negative control).
+
+## AI-Use & Provenance Disclosure
+
+- **AI Tools/Models Used:** AI assistants (Gemini, Claude, and GPT/Codex) were used for Lean 4 tactic drafting, proof refactoring, and documentation formatting.
+- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against Persistence Mechanics V5.0 (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).

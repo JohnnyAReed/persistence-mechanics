@@ -1,0 +1,17 @@
+version: v0.4
+project:
+ name: PersistenceMechanics
+ authors:
+ - "Johnny A. Reed"
+ responsible_maintainers:
+ - "Johnny A. Reed"
+ license: Apache-2.0
+automation:
+ methods:
+ - method: agent
+ notes: "AI-assisted tactic drafting (Gemini, Claude, GPT/Codex) under human supervision."
+ - method: manual
+ notes: "Human theorem-statement design, SCOPE.md correspondence review, and AxiomAudit.lean verification."
+review:
+ status: self-assessed
+ notes: "All 34 core declarations verified sorry-free under [propext, Classical.choice, Quot.sound]."
