@@ -67,9 +67,6 @@ python3 benchmarks/hit_scaling_test.py
 
 ---
 
-## What Is Not Yet Formalized in Lean 4
-The remaining frontier targets—including full 2D coupled stochastic FitzHugh–Nagumo SDE solutions with optional-stopping non-exit, forward Fokker–Planck non-equilibrium steady states (`P_ss` with `∇ · J_ss = 0`), first-principles Stratonovich TUR derivations, finite-dimensional/graph Helmholtz–Hodge decompositions, Fisher-metric dynamic variational boundaries, and the infinite-dimensional open problems in `Frontier.lean` (Freidlin–Wentzell quasi-potentials, Hodge–Morrey decompositions, and Hadamard shape derivatives)—are **not** yet formalized in Lean 4.
-
 ## Paper-to-Lean Correspondence
 
 | Paper Item | Lean Declaration | Module | Status |
@@ -95,7 +92,3 @@ This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-ag
 - **ContinuousTUR:** `JohnnyAReed/ContinuousTUR` (26 audited Lean 4 theorems for continuous-time Stratonovich TUR and 1D Fokker-Planck NESS).
 - **Persistence Monitor (`v0.3.0`):** `JohnnyAReed/persistence-monitor` (subspace split-flow diagnostics, AR(1)-whitened conformal e-processes, and `LeWorldModel` `hf_pusht` Branch C negative control).
 
-## AI-Use & Provenance Disclosure
-
-- **AI Tools/Models Used:** AI assistants (Gemini, Claude, and GPT/Codex) were used for Lean 4 tactic drafting, proof refactoring, and documentation formatting.
-- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against Machine-Checked Continuous-Time Stratonovich Thermodynamic Uncertainty Relations and Anytime-Valid Stochastic Drift Monitoring (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).
