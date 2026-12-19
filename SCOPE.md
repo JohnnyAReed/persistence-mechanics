@@ -51,10 +51,6 @@ This document maps every claim in Persistence Mechanics V5.0 to its Lean 4 statu
 - `PersistenceMechanics.energetic_contraction_of_pos_descent`
 - `PersistenceMechanics.energetic_contraction_diagonal_fisher`
 
-## 2. Quarantined Open Targets (`frontier` — explicit `sorry`, excluded from core)
-
-- `Frontier.lean`: General $d$-dimensional Fokker–Planck NESS existence, Stratonovich linear response, infinite-dimensional Hodge–Morrey decompositions, and nonsmooth Hadamard shape calculus.
-
 ## Paper-to-Lean Correspondence
 
 | Paper Item | Lean Declaration | Module | Status |
@@ -78,4 +74,4 @@ This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-ag
 ## AI-Use & Provenance Disclosure
 
 - **AI Tools/Models Used:** AI assistants (Gemini, Claude, and GPT/Codex) were used for Lean 4 tactic drafting, proof refactoring, and documentation formatting.
-- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against Persistence Mechanics V5.0 (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).
+- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against the paper specification (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).

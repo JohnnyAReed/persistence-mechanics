@@ -2,6 +2,8 @@
 
 # Persistence Mechanics
 
+Companion Lean 4 library for **Machine-Checked Continuous-Time Stratonovich Thermodynamic Uncertainty Relations and Anytime-Valid Stochastic Drift Monitoring** (1D Itô barrier bounds, 2D FitzHugh–Nagumo vorticity, discrete Hodge decomposition, and Fisher-metric boundary contraction).
+
 Machine-checked stochastic foundations in **Lean 4** paired with rectified non-equilibrium theory, numerical falsification benchmarks, and real-world empirical / neural world-model pipelines.
 
 Built on `Mathlib` and [`formal-mathfin`](https://github.com/formal-applied-math/formal-mathfin) (`v2.1.0`) on Lean `v4.35.0`.
@@ -96,4 +98,4 @@ This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-ag
 ## AI-Use & Provenance Disclosure
 
 - **AI Tools/Models Used:** AI assistants (Gemini, Claude, and GPT/Codex) were used for Lean 4 tactic drafting, proof refactoring, and documentation formatting.
-- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against Persistence Mechanics V5.0 (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).
+- **Human Authoring & Auditing Scope:** Johnny A. Reed designed the mathematical specifications, authored and audited every theorem statement against Machine-Checked Continuous-Time Stratonovich Thermodynamic Uncertainty Relations and Anytime-Valid Stochastic Drift Monitoring (documented in `SCOPE.md`), and verified all transitive axiom footprints via `PersistenceMechanics/AxiomAudit.lean` (`[propext, Classical.choice, Quot.sound]`, zero `sorryAx`).
