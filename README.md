@@ -1,4 +1,4 @@
-[![cLEANsheet Verified: Gold](https://img.shields.io/badge/cLEANsheet_Verified-Gold-D4AF37?style=flat-square)](https://anrgusc.github.io/cLEANsheet/?repo=JohnnyAReed%2Fpersistence-mechanics&ref=41b061b97782b82582a8d59b7e8901a73be7b78f)
+[![cLEANsheet Verified: Gold](https://img.shields.io/badge/cLEANsheet_Verified-Gold-D4AF37?style=flat-square)](https://anrgusc.github.io/cLEANsheet/?repo=JohnnyAReed%2Fpersistence-mechanics&ref=e26642bfe0e232834633a775fbd65c25b9af7a4f)
 
 # Persistence Mechanics
 
