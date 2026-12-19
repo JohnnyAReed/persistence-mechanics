@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PersistenceMechanicsAudit.Challenge",
+  "solution_module": "PersistenceMechanicsAudit.Solution",
+  "theorem_names": [
+    "PersistenceMechanicsAudit.coupledFunctional_hasFDerivAt",
+    "PersistenceMechanicsAudit.energetic_contraction_of_pos_descent",
+    "PersistenceMechanicsAudit.energetic_contraction_diagonal_fisher"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
