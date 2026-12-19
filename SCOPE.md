@@ -1,6 +1,6 @@
 # Scope & Theorem Correspondence (`persistence-mechanics`)
 
-This document maps every claim in Persistence Mechanics V5.0 to its Lean 4 status (`full` vs. `frontier`).
+Companion Lean 4 library for **Machine-Checked Continuous-Time Stratonovich Thermodynamic Uncertainty Relations and Anytime-Valid Stochastic Drift Monitoring**.
 
 ## 1. Verified Core (`full` — `[propext, Classical.choice, Quot.sound]`, zero `sorryAx`)
 
