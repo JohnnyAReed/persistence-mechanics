@@ -1,3 +1,4 @@
+import PersistenceMechanics.RuntimeBridge
 import PersistenceMechanics.Hodge
 
 namespace PersistenceMechanics
@@ -22,5 +23,9 @@ example : ∃ J : Matrix (Fin 2) (Fin 2) ℝ, J = symPart J + skewPart J :=
 
 example : ∃ M : Matrix (Fin 2) (Fin 2) ℝ, ∀ u : Fin 2 → ℝ, dotProduct u (Matrix.mulVec (skewPart M) u) = 0 :=
  ⟨fhnJacobian 3 1 0, skewPart_quadForm_zero (fhnJacobian 3 1 0)⟩
+
+
+example : 0 ≤ (1 : ℝ) * (1 + (1 / 2 : ℝ) * (2 - 1)) :=
+  PersistenceMechanics.RuntimeBridge.ville_ledger_nonreset_invariant 1 (1 / 2) 2 (by norm_num) (by norm_num) (by norm_num) (by norm_num)
 
 end PersistenceMechanics

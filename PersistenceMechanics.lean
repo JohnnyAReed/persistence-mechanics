@@ -7,6 +7,7 @@ import PersistenceMechanics.PathEntropyTUR
 import PersistenceMechanics.Hodge
 import PersistenceMechanics.FisherBoundary
 import PersistenceMechanics.Examples
+import PersistenceMechanics.RuntimeBridge
 
 /-!
 # Persistence Mechanics: Formal Foundations in Lean 4
@@ -28,4 +29,3 @@ Verified core library built on `Mathlib` and `formal-mathfin` (`v2.1.0`):
 - `PersistenceMechanics.FisherBoundary`: Parametric level-set boundaries,
   Fisher-metric Riemannian gradient descent, and energetic contraction.
 -/
-

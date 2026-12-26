@@ -90,5 +90,9 @@ This Lean 4 formalization was directed and reviewed by Johnny A. Reed with AI-ag
 ## Companion Repositories
 
 - **ContinuousTUR:** `JohnnyAReed/ContinuousTUR` (26 audited Lean 4 theorems for continuous-time Stratonovich TUR and 1D Fokker-Planck NESS).
-- **Persistence Monitor (`v0.3.0`):** `JohnnyAReed/persistence-monitor` (subspace split-flow diagnostics, AR(1)-whitened conformal e-processes, and `LeWorldModel` `hf_pusht` Branch C negative control).
+- **Persistence Monitor (`v0.6.0`):** `JohnnyAReed/persistence-monitor` (subspace split-flow diagnostics, AR(1)-whitened conformal e-processes, and `LeWorldModel` `hf_pusht` Branch C negative control).
 
+
+## License
+
+Dual-licensed under [Apache-2.0](LICENSE) and [MIT](LICENSE-MIT).

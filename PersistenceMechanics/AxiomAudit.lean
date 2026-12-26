@@ -6,6 +6,7 @@ import PersistenceMechanics.IndepBrownianPairIto
 import PersistenceMechanics.PathEntropyTUR
 import PersistenceMechanics.Hodge
 import PersistenceMechanics.FisherBoundary
+import PersistenceMechanics.RuntimeBridge
 
 /-!
 # Axiom Audit
@@ -47,3 +48,9 @@ contain zero `sorryAx` or custom axioms.
 #print axioms PersistenceMechanics.fisher_riemannian_descent_strict
 #print axioms PersistenceMechanics.energetic_contraction_of_pos_descent
 #print axioms PersistenceMechanics.energetic_contraction_diagonal_fisher
+#print axioms PersistenceMechanics.RuntimeBridge.ville_ledger_nonreset_invariant
+#print axioms PersistenceMechanics.RuntimeBridge.mixture_linear_supermartingale_nonneg
+#print axioms PersistenceMechanics.RuntimeBridge.edo_betting_schedule_mem_Icc
+#print axioms PersistenceMechanics.RuntimeBridge.edo_ledger_nonneg
+#print axioms PersistenceMechanics.RuntimeBridge.tur_cantelli_runtime_floor
+#print axioms PersistenceMechanics.RuntimeBridge.interval_lipschitz_product_bound
